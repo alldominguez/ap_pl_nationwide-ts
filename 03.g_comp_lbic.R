@@ -1,7 +1,7 @@
 # -------------------------------------------------------------------------------------------- # 
 # Script aim: In this script we fit a g-computation model for estimate pregnancy loss in the 
 # the additive scale assuming the nationwide curve as the true-lag biological shape 
-# File: 03.g_comp-lbic.R
+# File: 03.g_comp_lbic.R
 # Author(s): Alan Domínguez, Marianthi-Anna Kioumourtzoglou, Xavier Basagaña 
 # First edit: 13/08/2025 
 # Last edit: 30/12/2026
