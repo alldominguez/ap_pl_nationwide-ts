@@ -1,6 +1,6 @@
 # ----------------------------------------------------------------------------------------------- # 
 # Script aim 1: In this script we fit a two-stage model for the association between pm25 and LBIC
-# File: 02.main_analysis_two-stage_dlnm-lbic.R
+# File: 02.two-stage_dlnm-lbic.R
 # Author(s): Alan Domínguez , Xavier Basagaña
 # Reviewer(s): Blanca Paniello-Castillo
 # First edit: 13/08/2025 
