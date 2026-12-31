@@ -110,9 +110,9 @@ lbic_ts_wide_all <- lbic_ts_wide_all %>%
 
 dplyr::glimpse(lbic_ts_wide_all)
 
-########################################################################################
-### --- Two-stage metanalysis (pooling province levels)- without province level  --- ###
-#######################################################################################
+#################################################################
+### --- Two-stage metanalysis (pooling province levels)  --- ###
+################################################################
 
 #######################################
 ### --- First stage - analysis --- ###
@@ -241,7 +241,7 @@ fig_nat
 ### --- G computation  --- ###
 #############################
 
-# note: In this version, we estimate pregnancy losses attributable to a 5 ug/m3 increase
+# note: In this version, we estimate pregnancy losses attributable to a 1 ug/m3 increase
 # in observed PM2.5 levels, instead of comparing fixed exposure values.
 
 # note: here we define some parameters 
